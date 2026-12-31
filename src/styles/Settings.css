@@ -1,0 +1,109 @@
+.settings-page {
+  flex: 1;
+  min-width: 0;
+  min-height: calc(100vh - 75px);
+  padding: 35px;
+  background: #f7f5f0;
+}
+.settings-heading {
+  margin-bottom: 25px;
+}
+.settings-heading > p {
+  color: #668363;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+.settings-heading h1 {
+  color: #353a35;
+  font-size: 28px;
+  margin: 8px 0;
+}
+.settings-heading span,
+.settings-card-heading p {
+  color: #777d75;
+  font-size: 13px;
+}
+.settings-card {
+  max-width: 700px;
+  background: white;
+  border: 1px solid #e8e8df;
+  border-radius: 13px;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+.settings-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #668363;
+  margin-bottom: 22px;
+}
+.settings-card-heading h2 {
+  color: #353a35;
+  font-size: 17px;
+  margin: 0 0 5px;
+}
+.settings-card-heading p {
+  margin: 0;
+}
+.settings-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.settings-card form label {
+  color: #526052;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+.settings-card form input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #e3e5dc;
+  border-radius: 8px;
+  outline: none;
+  font: inherit;
+}
+.settings-card form input:focus {
+  border-color: #83a47e;
+}
+.settings-save-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  align-self: flex-start;
+  margin-top: 15px;
+  padding: 11px 18px;
+  background: #668363;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font: inherit;
+}
+.settings-save-button:hover {
+  background: #526f50;
+}
+.settings-note {
+  padding: 14px;
+  background: #f0f4ee;
+  color: #667463;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+@media (max-width: 600px) {
+  .settings-page {
+    padding: 20px;
+  }
+  .settings-card {
+    padding: 18px;
+  }
+  .settings-save-button {
+    width: 100%;
+  }
+}

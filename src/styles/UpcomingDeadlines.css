@@ -1,0 +1,128 @@
+.deadlines-page {
+    padding: 35px;
+    background: #f7f5f0;
+    min-height: calc(100vh - 85px);
+}
+.deadlines-heading p {
+    color: #668363;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+.deadlines-heading h1 {
+    color: #353a35;
+    margin: 8px 0;
+    font-size: 28px;
+}
+.deadlines-heading span {
+    color: #777d75;
+    font-size: 14px;
+}
+.deadline-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 28px 0;
+}
+.deadline-summary > div {
+    background: white;
+    padding: 20px;
+    border-radius: 13px;
+    border: 1px solid #e8e8df;
+}
+.deadline-summary h3 {
+    font-size: 26px;
+    margin: 0 0 5px;
+    color: #526f50;
+}
+.deadline-summary p {
+    margin: 0;
+    color: #777d75;
+    font-size: 13px;
+}
+.deadline-section {
+    margin-bottom: 28px;
+}
+.deadline-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+.deadline-section-heading h2 {
+    color: #353a35;
+    font-size: 17px;
+}
+.deadline-section-heading span {
+    padding: 4px 9px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+.overdue-count {
+    background: #f8e8e5;
+    color: #a65345;
+}
+.today-count {
+    background: #e8efe7;
+    color: #526f50;
+}
+.upcoming-count {
+    background: #e8eef3;
+    color: #58778a;
+}
+.deadline-task-card {
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid #e8e8df;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+.deadline-task-info h3 {
+    margin: 0 0 6px;
+    color: #353a35;
+    font-size: 15px;
+}
+.deadline-task-info p {
+    color: #777d75;
+    font-size: 13px;
+    margin: 0 0 9px;
+}
+.deadline-task-info span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #668363;
+    font-size: 12px;
+}
+.deadline-task-actions {
+    display: flex;
+    gap: 8px;
+}
+.deadline-task-actions button {
+    border: none;
+    background: #e8efe7;
+    color: #526f50;
+    padding: 9px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+.deadline-task-actions button:last-child {
+    background: #f8e8e5;
+    color: #a65345;
+}
+.deadline-empty {
+    background: white;
+    padding: 18px;
+    border-radius: 10px;
+    color: #92988f;
+    font-size: 13px;
+}
+@media (max-width: 600px) {
+    .deadlines-page {padding: 20px;}
+    .deadline-summary { grid-template-columns: 1fr;}
+    .deadline-task-card {align-items: flex-start;}
+}

@@ -1,0 +1,154 @@
+
+.planner-page {
+  min-height: calc(100vh - 85px);
+  padding: 35px;
+  background: #f7f5f0;
+}
+.planner-heading p {
+  color: #668363;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+.planner-heading h1 {
+  color: #353a35;
+  margin: 8px 0;
+  font-size: 28px;
+}
+.planner-heading span {
+  color: #777d75;
+  font-size: 14px;
+}
+.planner-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 30px 0 22px;
+}
+.planner-view-buttons,
+.planner-date-navigation {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.planner-view-buttons button,
+.planner-date-navigation button {
+  border: 1px solid #e3e5dc;
+  background: white;
+  color: #667064;
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+.planner-view-buttons button.selected,
+.planner-date-navigation .today-button {
+  background: #668363;
+  color: white;
+  border-color: #668363;
+}
+.planner-date-navigation strong {
+  color: #353a35;
+  font-size: 14px;
+  min-width: 180px;
+  text-align: center;
+}
+.daily-planner {
+  background: white;
+  border: 1px solid #e8e8df;
+  border-radius: 14px;
+  padding: 24px;
+  min-height: 300px;
+}
+.daily-planner h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #526f50;
+  font-size: 18px;
+  margin: 0 0 20px;
+}
+.planner-task {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 15px;
+  margin-bottom: 12px;
+  border: 1px solid #e8e8df;
+  border-left: 4px solid #d6a35c;
+  border-radius: 9px;
+  background: #fffefa;
+  cursor: pointer;
+}
+.planner-task.inprogress {
+  border-left-color: #7b9eaf;
+}
+.planner-task.done {
+  border-left-color: #83a47e;
+  opacity: 0.75;
+}
+.planner-task strong {
+  color: #353a35;
+  font-size: 14px;
+}
+.planner-task span,
+.planner-task small {
+  color: #777d75;
+  font-size: 12px;
+}
+.planner-empty,
+.week-empty {
+  color: #92988f;
+  font-size: 13px;
+}
+.weekly-planner {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(150px, 1fr));
+  gap: 12px;
+  overflow-x: auto;
+  align-items: stretch;
+}
+.week-day {
+  min-height: 300px;
+  padding: 14px;
+  background: white;
+  border: 1px solid #e8e8df;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.week-day.current-day {
+  border: 2px solid #83a47e;
+  background: #f5f8f2;
+}
+.week-day-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 18px;
+  color: #526f50;
+}
+.week-day-heading span {
+  font-size: 12px;
+}
+.week-day-heading strong {
+  font-size: 23px;
+}
+.week-day .planner-task {
+  padding: 10px;
+}
+@media (max-width: 700px) {
+  .planner-page {
+    padding: 20px;
+  }
+  .planner-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .planner-date-navigation {
+    flex-wrap: wrap;
+  }
+  .weekly-planner {
+    grid-template-columns: repeat(7, 170px);
+  }
+}

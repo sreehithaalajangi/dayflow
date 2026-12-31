@@ -1,0 +1,19 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body {
+    font-family: "Segoe UI" , sans-serif;
+    background-color: #f7f5f0;
+    color: #353a35;
+}
+button,
+input{
+    font-family:inherit;
+}
+.app{
+    min-height:100vh;
+    width:100%
+}

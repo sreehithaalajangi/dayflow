@@ -1,0 +1,85 @@
+
+.sticky-note {
+  width: 275px;
+  min-width: 275px;
+  min-height: 190px;
+  box-sizing: border-box;
+  padding: 17px;
+  background: #f7e485;
+  border-radius: 3px;
+  box-shadow: 3px 5px 12px rgba(75, 65, 25, 0.13);
+  transform: rotate(1deg);
+  display: flex;
+  flex-direction: column;
+}
+.sticky-note-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sticky-note-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #594B22;
+}
+
+.sticky-note-title h3 {
+  font-size: 16px;
+  margin: 0;
+  font-weight: 700;
+}
+
+.clear-note-button {
+  border: none;
+  background: transparent;
+  color: #806B2B;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.clear-note-button:hover {
+  background: rgba(120, 95, 20, 0.12);
+}
+
+.sticky-note-subtitle {
+  font-size: 11px;
+  color: #806B2B;
+  margin: 10px 0;
+}
+
+.sticky-note-input {
+  flex: 1;
+  min-height: 105px;
+  width: 100%;
+  box-sizing: border-box;
+  resize: none;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #594B22;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.sticky-note-input::placeholder {
+  color: #A28D4D;
+}
+
+.sticky-note-footer {
+  font-size: 10px;
+  color: #8B742B;
+  text-align: right;
+  margin: 8px 0 0;
+}
+
+@media (max-width: 700px) {
+  .sticky-note {
+    width: 100%;
+    min-width: 0;
+    transform: none;
+  }
+}

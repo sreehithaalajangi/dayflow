@@ -1,0 +1,129 @@
+.modal-overlay{
+    position:fixed;
+    inset: 0;
+    background: rgba(35,42,35,0.45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+}
+.task-modal{
+    width:100%;
+    max-width:550px;
+    max-height: 90vh;
+    background: #f7f5f0;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.15);
+}
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+.modal-label{
+    color:#668363;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+.modal-header h2{
+    color: #353A35;
+    font-size: 25px;
+    margin: 0 0 6px;
+}
+.modal-subtitle {
+    color: #777D75;
+    font-size: 13px;
+    margin: 0;
+}
+.modal-close {
+    background: #E8EFE7;
+    border: none;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #353A35;
+}
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+    margin-bottom: 18px;
+}
+.form-group label {
+    color: #353A35;
+    font-size: 13px;
+    font-weight: 600;
+}
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width:100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #DCE3D9;
+    border-radius: 9px;
+    background: white;
+    color: #353A35;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus{
+    border-color: #668363;
+    box-shadow: 0 0 0 2px rgba(102, 131, 99, 0.12);
+}
+.form-group textarea {
+    resize: vertical;
+}
+.form-row{
+    display: flex;
+    gap: 15px;
+}
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+.cancel-button,
+.submit-task-button {
+    padding: 11px 20px;
+    border-radius:9px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.cancel-button{
+    background: transparent;
+    border: 1px solid #D5DCD2;
+    color: #555d54;
+}
+.submit-task-button{
+    background: #668363;
+    border: 1px solid #668363;
+    color: white;
+}
+.submit-task-button:hover {
+    background: #526F50;
+}
+@media (max-width:500px){
+    .task-modal{
+        padding: 22px;
+    }
+    .form-row{
+        flex-direction: column;
+        gap: 0;
+    }
+}
